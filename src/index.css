@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-accent: "Plus Jakarta Sans", "Poppins", system-ui, sans-serif;
+
+  /* Requested Pastel Palette */
+  --color-lavender: #e6ddf5;
+  --color-blush: #f8dde5;
+  --color-babyblue: #dcebfa;
+  --color-butter: #fff1cc;
+  --color-mint: #ddf1e5;
+  --color-cream: #fffdf8;
+  --color-charcoal: #353344;
+  --color-charcoal-soft: #5a576b;
+
+  /* Supporting readable editorial ink tones */
+  --color-plum-ink: #5d4570;
+  --color-rose-ink: #8a4b62;
+  --color-sky-ink: #3c5f86;
+  --color-sage-ink: #3a6b52;
+  --color-amber-ink: #7d6122;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #fffdf8;
+    color: #353344;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+  h4, h5 {
+    font-family: var(--font-accent);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-accent {
+  font-family: var(--font-accent);
+}
+
+/* Soft pastel paper dot grain */
+.bg-pastel-dots {
+  background-image: radial-gradient(rgba(93, 69, 112, 0.11) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Editorial pastel hero canvas */
+.bg-hero-pastel {
+  background:
+    radial-gradient(circle at 12% 18%, rgba(248, 221, 229, 0.85) 0%, rgba(248, 221, 229, 0) 46%),
+    radial-gradient(circle at 86% 14%, rgba(230, 221, 245, 0.92) 0%, rgba(230, 221, 245, 0) 48%),
+    radial-gradient(circle at 76% 86%, rgba(220, 235, 250, 0.65) 0%, rgba(220, 235, 250, 0) 44%),
+    radial-gradient(circle at 24% 88%, rgba(255, 241, 204, 0.5) 0%, rgba(255, 241, 204, 0) 42%),
+    #fffdf8;
+}
+
+/* Inviting pastel contact gradient */
+.bg-contact-pastel {
+  background:
+    radial-gradient(circle at 18% 22%, rgba(248, 221, 229, 0.95) 0%, rgba(248, 221, 229, 0) 52%),
+    radial-gradient(circle at 84% 76%, rgba(220, 235, 250, 0.72) 0%, rgba(220, 235, 250, 0) 48%),
+    linear-gradient(135deg, #f8dde5 0%, #ede3f6 48%, #e6ddf5 100%);
+}
+
+/* Subtle glass surface */
+.glass-pastel {
+  background: rgba(255, 253, 248, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+/* Soft editorial shadows */
+.shadow-pastel {
+  box-shadow:
+    0 2px 6px rgba(53, 51, 68, 0.03),
+    0 18px 40px -22px rgba(93, 69, 112, 0.22);
+}
+
+.shadow-pastel-hover:hover {
+  box-shadow:
+    0 4px 12px rgba(53, 51, 68, 0.05),
+    0 26px 52px -22px rgba(93, 69, 112, 0.3);
+}
+
+/* Soft gradient accent text */
+.text-pastel-editorial {
+  background: linear-gradient(115deg, #353344 0%, #6b4c7a 52%, #9a5a74 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom warm pastel scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #fffdf8;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6c9eb;
+  border-radius: 999px;
+  border: 2px solid #fffdf8;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b9a4da;
+}
+
+/* Accessible focus rings */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #6b4c7a;
+  outline-offset: 2px;
+}
